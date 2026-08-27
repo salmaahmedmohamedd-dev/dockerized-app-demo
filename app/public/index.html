@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple UI Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Simple Node UI</h1>
+
+  <button id="loadBtn">Get Message from Backend</button>
+  <p id="output"></p>
+
+  <hr>
+
+  <h2>Update Profile</h2>
+  <form id="profileForm">
+    <input type="number" id="userid" placeholder="User ID" value="1"><br><br>
+    <input type="text" id="name" placeholder="Name"><br><br>
+    <input type="email" id="email" placeholder="Email"><br><br>
+    <button type="submit">Save Profile</button>
+  </form>
+  <p id="saveStatus"></p>
+
+  <hr>
+
+  <button id="getProfileBtn">Get Profile</button>
+  <pre id="profileOutput"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
