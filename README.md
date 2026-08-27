@@ -64,10 +64,13 @@ This spins up three containers:
 
 ## API
 
-| Route | Description |
-|---|---|
-| `GET /` | Serves the demo UI |
-| `GET /api/message` | Returns a sample JSON message |
+| Route | Method | Description |
+|---|---|---|
+| `/` | GET | Serves the demo UI |
+| `/api/message` | GET | Returns a sample JSON message |
+| `/get-profile` | GET | Fetches the saved user profile (currently hardcoded to `userid: 1`) |
+| `/update-profile` | POST | Saves or updates a user profile (upsert) |
+| `/profile-picture` | GET | Returns a profile image file |
 
 ## Notes
 
