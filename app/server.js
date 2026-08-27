@@ -54,11 +54,15 @@ app.post('/update-profile', async (req, res) => {
 });
 
 app.get('/profile-picture', (req, res) => {
-  const img = fs.readFileSync('profile-1.jpg');
-  res.writeHead(200, { 'Content-Type': 'image/jpg' });
-  res.end(img, 'binary');
+  const imgPath = path.join(__dirname, 'profile-1.jpg');
+  fs.readFile(imgPath, (err, img) => {
+    if (err) {
+      return res.status(404).json({ error: 'Profile picture not found' });
+    }
+    res.writeHead(200, { 'Content-Type': 'image/jpeg' });
+    res.end(img, 'binary');
+  });
 });
-
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
